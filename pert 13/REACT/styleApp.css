@@ -1,0 +1,31 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+.App{
+    width:100%;
+}
+
+.header{
+    background:#1565c0;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-bottom:30px;
+}
+
+.header h1{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.header p{
+    font-size:18px;
+}

@@ -1,0 +1,106 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to bottom,#47b85f,#a9e9b3);
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.register-box{
+    width:320px;
+    background:#42b857;
+    padding:25px;
+    border-radius:5px;
+    box-shadow:0 10px 20px rgba(0,0,0,.35);
+}
+
+.register-box h2{
+    color:white;
+    text-align:center;
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+.register-box input[type="text"],
+.register-box input[type="email"],
+.register-box input[type="password"],
+.register-box input[type="tel"],
+.register-box input[type="date"]{
+
+    width:100%;
+    border:none;
+    border-bottom:1px solid rgba(255,255,255,.8);
+    background:transparent;
+    padding:10px 0;
+    margin-bottom:15px;
+    color:white;
+    outline:none;
+    font-size:14px;
+}
+
+.register-box input::placeholder{
+    color:#e9f8eb;
+}
+
+.register-box label{
+    color:white;
+    font-size:13px;
+}
+
+.gender{
+    margin:10px 0 18px;
+    color:white;
+    font-size:13px;
+}
+
+.gender input{
+    margin-left:8px;
+    margin-right:3px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    border-radius:20px;
+    background:white;
+    color:#2ca24a;
+    font-weight:bold;
+    letter-spacing:2px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#dff7e5;
+}
+
+p{
+    margin-top:15px;
+    text-align:center;
+}
+
+p a{
+    color:white;
+    text-decoration:none;
+    font-size:13px;
+}
+
+p a:hover{
+    text-decoration:underline;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"
+        <meta name="viewport" content="widht=device-width, initial-scale=1.0" />
+        <title>JavaSript</title>
+    </head>
+    <body>
+        <h1>Belajar JavaScrip</h1>
+        <script>
+            var awal = prompt("Angka awal ?", 0);
+            var akhir = prompt("angka Akhir ?", 0);
+            var tesk = "";
+
+            if (akhir < awal) {
+                for (let i = awal; i >= akhir; i--) {
+                    teks += i + "<br>";
+                }
+            } else if (awal <= akhir) {
+                for (let i = awl; i <= akhir; i++) {
+                    teks += i + "<br>";
+                }
+            }
+
+            document.write("<p>" + teks + "</p>");
+        </script>
+    </body>
+</html>
